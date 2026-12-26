@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OnEvents//OnEvents Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VEVENT
+UID:57c4b72b-af16-43ce-ae1d-db323fc4368a@onevents.ru
+DTSTART;TZID=Europe/Moscow:20271007T100000
+DTEND;TZID=Europe/Moscow:20271007T180000
+SUMMARY:INFOSTART TECH EVENT 2027 (7 октября)
+DESCRIPTION:INFOSTART TECH EVENT 2027 — 17-я ежегодная конференция для разработчиков\, архитекторов\, DevOps-инженеров и руководителей цифровой трансформации\, а также других специалистов по работе с 1С. В программе 80% докладов посвящено автоматизации и разработке на платформе 1С:Предприятие\, 20% — технологиям вокруг 1С.\n\nСсылка: https://infostart.ru/event/tech2027\n\nВремя: 10:00-18:00\n\nПоказать на карте: https://clck.ru/3Xf869
+LOCATION:Санкт-Петербург, Пироговская набережная 5/2, отель “Санкт-Петербург”
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f33665fc-0900-4082-a60f-322135f78756@onevents.ru
+DTSTART;TZID=Europe/Moscow:20271008T100000
+DTEND;TZID=Europe/Moscow:20271008T180000
+SUMMARY:INFOSTART TECH EVENT 2027 (8 октября)
+DESCRIPTION:INFOSTART TECH EVENT 2027 — 17-я ежегодная конференция для разработчиков\, архитекторов\, DevOps-инженеров и руководителей цифровой трансформации\, а также других специалистов по работе с 1С. В программе 80% докладов посвящено автоматизации и разработке на платформе 1С:Предприятие\, 20% — технологиям вокруг 1С.\n\nСсылка: https://infostart.ru/event/tech2027\n\nВремя: 10:00-18:00\n\nПоказать на карте: https://clck.ru/3Xf869
+LOCATION:Санкт-Петербург, Пироговская набережная 5/2, отель “Санкт-Петербург”
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b31dc674-53ad-497c-b5aa-08ac26747a08@onevents.ru
+DTSTART;TZID=Europe/Moscow:20271009T100000
+DTEND;TZID=Europe/Moscow:20271009T180000
+SUMMARY:INFOSTART TECH EVENT 2027 (9 октября)
+DESCRIPTION:INFOSTART TECH EVENT 2027 — 17-я ежегодная конференция для разработчиков\, архитекторов\, DevOps-инженеров и руководителей цифровой трансформации\, а также других специалистов по работе с 1С. В программе 80% докладов посвящено автоматизации и разработке на платформе 1С:Предприятие\, 20% — технологиям вокруг 1С.\n\nСсылка: https://infostart.ru/event/tech2027\n\nВремя: 10:00-18:00\n\nПоказать на карте: https://clck.ru/3Xf869
+LOCATION:Санкт-Петербург, Пироговская набережная 5/2, отель “Санкт-Петербург”
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
